@@ -14,7 +14,7 @@ Below diagram shows how it works:
 +-------------+     +----------------+
 ```
 First add thing named `test_device` to AWS IoT console.
-# publish data 
+# Publish data 
 1) a device or PC running the AWS IoT SDK (C/python etc) which publish the MQTT topic to AWS IoT core.
 From IoT C SDK, adding a Json topic to report the temperature for example. The other setting is in page how to set up SDK, including the certitificates.
 `                time_t seconds= time(NULL);
@@ -46,7 +46,7 @@ def lambda_handler(event, context):
             })
 ```
 4) create a dynamoDB table named `sdktesting`. Set the primary partition key as `epoch` (Number).
-# retrieve data 
+# Retrieve data 
 5) create an API gateway REST API name `testAPI` to access the temperature data, adding GET and POST(for job) method. Set the handling of the REST API to lambda function `test_lambda`
 6) add code in lambda function to handle the HTTP request. It will return latest 20 seconds data from DynamoDB table `sdktesting` as Json format. 
 ```
