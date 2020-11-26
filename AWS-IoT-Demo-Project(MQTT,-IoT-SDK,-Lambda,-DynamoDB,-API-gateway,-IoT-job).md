@@ -1,4 +1,5 @@
-For this page, it shows how a "typical" IoT working.
+For this page, it shows how a "typical" IoT framework working.
+It uses AWS IoT SDK, MQTT, Json, Lambda, DynamoDB, API gateway, IoT core, IoT job
 Below diagram shows how it works:  
 ```
 +-------------+     +----------------+
